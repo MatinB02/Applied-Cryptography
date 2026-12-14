@@ -1,0 +1,62 @@
+=== VIGENERE CIPHER EXPERIMENT ===
+Random seed: 11007613224681075930
+Plaintext length (A-Z only): 5253
+Generated key length: 8
+Actual key (for evaluation only): DNKCPQKF
+Effective key: DNKCPQKF
+Plaintext preview:  ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
+Ciphertext preview: RAKEAUKWPBBPXDQNQRKTAOCUUVXIPIWFOYQTDKZTIFDWSUXYVYOHIJRJFVDAPDNKRYVQLUNYKRBQPTDTZNBFIXOHRHXVGOCNGRDJ
+
+=== 1. KEY LENGTH ESTIMATION ===
+Length | Average IC
+     1 | 0.041248
+     2 | 0.046882
+     3 | 0.041223
+     4 | 0.056387
+     5 | 0.041358
+     6 | 0.046816
+     7 | 0.041470
+     8 | 0.069138  <-- selected
+     9 | 0.041315
+    10 | 0.047034
+    11 | 0.041267
+    12 | 0.056435
+    13 | 0.041140
+    14 | 0.047013
+    15 | 0.041146
+    16 | 0.069294
+    17 | 0.041368
+    18 | 0.046916
+    19 | 0.041108
+    20 | 0.056632
+Estimated key length: 8
+
+=== 2. FREQUENCY ANALYSIS (CHI-SQUARED) ===
+Position  1 | D: 36.736, O: 2976.226, P: 2998.839
+Position  2 | N: 31.786, Y: 1998.750, Z: 2349.532
+Position  3 | K: 39.763, W: 1833.051, V: 2417.601
+Position  4 | C: 50.678, N: 2592.728, I: 2820.566
+Position  5 | P: 25.190, A: 3051.074, B: 3329.291
+Position  6 | Q: 33.284, B: 2730.200, W: 3119.026
+Position  7 | K: 29.557, W: 2620.950, V: 2632.424
+Position  8 | F: 28.774, Q: 1766.266, L: 2468.350
+Recovered key: DNKCPQKF
+
+=== 3. KEY SPACE REDUCTION ===
+Initial search space for lengths 1-20: 20,725,274,851,017,785,518,433,805,270
+Full space for selected length: 26^8 = 208,827,064,576
+Retaining top 3 letters per position: 3^8 = 6,561
+Conditional reduction factor: 31,828,542.078x
+Conditional percentage reduction: 99.999996858%
+Conditional reduction in bits: 24.924
+Chi-squared evaluations: 208 (plus IC length estimation)
+Note: the reduced candidate set is represented, not exhaustively searched.
+
+=== 4. EVALUATION ===
+Effective key length correct: True
+Exact generated key recovered: True
+Equivalent key recovered: True
+True key in top-3 candidate set: True
+Plaintext character accuracy: 100.0000%
+Exact plaintext recovered: True
+Recovered plaintext preview: ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
