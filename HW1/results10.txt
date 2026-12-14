@@ -1,0 +1,64 @@
+=== VIGENERE CIPHER EXPERIMENT ===
+Random seed: 18192989894198957509
+Plaintext length (A-Z only): 5253
+Generated key length: 10
+Actual key (for evaluation only): OKNYZTKXCH
+Effective key: OKNYZTKXCH
+Plaintext preview:  ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
+Ciphertext preview: CXNAKXKOOVFXVLFBXBCYZIFNQBXDCZAKYJFKYRRVTCGSCXXQUSSPGRGXMFVFOXQDNEVLYLRDUCQHKAVVKKEBSAOZQBBDEWRBNBVO
+
+=== 1. KEY LENGTH ESTIMATION ===
+Length | Average IC
+     1 | 0.041612
+     2 | 0.045220
+     3 | 0.041694
+     4 | 0.045200
+     5 | 0.055890
+     6 | 0.045184
+     7 | 0.041435
+     8 | 0.045422
+     9 | 0.041586
+    10 | 0.069021  <-- selected
+    11 | 0.041458
+    12 | 0.045421
+    13 | 0.041622
+    14 | 0.045276
+    15 | 0.055789
+    16 | 0.045400
+    17 | 0.041304
+    18 | 0.045312
+    19 | 0.041561
+    20 | 0.069002
+Estimated key length: 10
+
+=== 2. FREQUENCY ANALYSIS (CHI-SQUARED) ===
+Position  1 | O: 26.483, Z: 1691.592, H: 2278.209
+Position  2 | K: 28.404, V: 1331.033, J: 1644.097
+Position  3 | N: 36.550, Z: 2287.963, D: 2315.624
+Position  4 | Y: 21.053, J: 1778.681, X: 2156.530
+Position  5 | Z: 33.927, S: 1831.467, B: 2387.874
+Position  6 | T: 38.853, F: 1871.961, E: 2077.568
+Position  7 | K: 25.623, W: 2085.236, V: 2434.669
+Position  8 | X: 27.870, I: 1836.138, J: 2130.971
+Position  9 | C: 33.320, N: 1453.312, O: 1829.733
+Position 10 | H: 26.870, T: 1762.386, S: 2010.364
+Recovered key: OKNYZTKXCH
+
+=== 3. KEY SPACE REDUCTION ===
+Initial search space for lengths 1-20: 20,725,274,851,017,785,518,433,805,270
+Full space for selected length: 26^10 = 141,167,095,653,376
+Retaining top 3 letters per position: 3^10 = 59,049
+Conditional reduction factor: 2,390,677,160.551x
+Conditional percentage reduction: 99.999999958%
+Conditional reduction in bits: 31.155
+Chi-squared evaluations: 260 (plus IC length estimation)
+Note: the reduced candidate set is represented, not exhaustively searched.
+
+=== 4. EVALUATION ===
+Effective key length correct: True
+Exact generated key recovered: True
+Equivalent key recovered: True
+True key in top-3 candidate set: True
+Plaintext character accuracy: 100.0000%
+Exact plaintext recovered: True
+Recovered plaintext preview: ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
