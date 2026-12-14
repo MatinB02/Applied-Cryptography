@@ -1,0 +1,60 @@
+=== CHILOW-32 REDUCED-ROUND CRYPTANALYSIS ===
+Seed: 2026
+Trials: 10
+
+1. ONE-ROUND EFFECTIVE MASK RECOVERY
+33 chosen-ciphertext queries per trial; 1024 linear equations in 32 bits
+Trial  1: rank=32, actual W=80A4DF5A, recovered W=80A4DF5A, actual M=0EFD169F, recovered M=0EFD169F, exact=True, 20 held-out checks=True
+Trial  2: rank=32, actual W=3D6C51E3, recovered W=3D6C51E3, actual M=586388A5, recovered M=586388A5, exact=True, 20 held-out checks=True
+Trial  3: rank=32, actual W=FFE976AB, recovered W=FFE976AB, actual M=D2EB2843, recovered M=D2EB2843, exact=True, 20 held-out checks=True
+Trial  4: rank=32, actual W=6C167229, recovered W=6C167229, actual M=5F5A6EA8, recovered M=5F5A6EA8, exact=True, 20 held-out checks=True
+Trial  5: rank=32, actual W=7AAC319F, recovered W=7AAC319F, actual M=B1004A91, recovered M=B1004A91, exact=True, 20 held-out checks=True
+Trial  6: rank=32, actual W=E2CBBB93, recovered W=E2CBBB93, actual M=53FD414C, recovered M=53FD414C, exact=True, 20 held-out checks=True
+Trial  7: rank=32, actual W=E26B524A, recovered W=E26B524A, actual M=7B0E223A, recovered M=7B0E223A, exact=True, 20 held-out checks=True
+Trial  8: rank=32, actual W=82E26123, recovered W=82E26123, actual M=56AB57DE, recovered M=56AB57DE, exact=True, 20 held-out checks=True
+Trial  9: rank=32, actual W=F71BD135, recovered W=F71BD135, actual M=D48ABEB3, recovered M=D48ABEB3, exact=True, 20 held-out checks=True
+Trial 10: rank=32, actual W=94A4D29C, recovered W=94A4D29C, actual M=58390738, recovered M=58390738, exact=True, 20 held-out checks=True
+Mask recovery successes: 10/10
+Recovered masks are not the full 128-bit master key.
+
+2. INTEGRAL DISTINGUISHERS
+Each row compares reduced and full cipher on the same cube/key/tweak.
+Rounds | Cube dimension | Queries per trial | Reduced zero sums | Full zero sums
+  r=1, trial= 1: reduced XOR=00000000; full XOR=55EF73DC
+  r=1, trial= 2: reduced XOR=00000000; full XOR=5F054DF9
+  r=1, trial= 3: reduced XOR=00000000; full XOR=B3BA6F96
+  r=1, trial= 4: reduced XOR=00000000; full XOR=6687950E
+  r=1, trial= 5: reduced XOR=00000000; full XOR=0C09639D
+  r=1, trial= 6: reduced XOR=00000000; full XOR=B32E17BF
+  r=1, trial= 7: reduced XOR=00000000; full XOR=3B48E323
+  r=1, trial= 8: reduced XOR=00000000; full XOR=C58261BE
+  r=1, trial= 9: reduced XOR=00000000; full XOR=B54E0A1E
+  r=1, trial=10: reduced XOR=00000000; full XOR=68B4ED20
+     1 |              3 |                 8 | 10/10 | 0/10
+  r=2, trial= 1: reduced XOR=00000000; full XOR=45A8B88E
+  r=2, trial= 2: reduced XOR=00000000; full XOR=64EB52DC
+  r=2, trial= 3: reduced XOR=00000000; full XOR=E1B89C3F
+  r=2, trial= 4: reduced XOR=00000000; full XOR=0599BECA
+  r=2, trial= 5: reduced XOR=00000000; full XOR=4A29AE40
+  r=2, trial= 6: reduced XOR=00000000; full XOR=8E25297F
+  r=2, trial= 7: reduced XOR=00000000; full XOR=6502FB9F
+  r=2, trial= 8: reduced XOR=00000000; full XOR=ECB55497
+  r=2, trial= 9: reduced XOR=00000000; full XOR=8F75C661
+  r=2, trial=10: reduced XOR=00000000; full XOR=4F1105BC
+     2 |              5 |                32 | 10/10 | 0/10
+  r=3, trial= 1: reduced XOR=00000000; full XOR=BE3F970D
+  r=3, trial= 2: reduced XOR=00000000; full XOR=2993C0F7
+  r=3, trial= 3: reduced XOR=00000000; full XOR=2C85F822
+  r=3, trial= 4: reduced XOR=00000000; full XOR=616F9C6C
+  r=3, trial= 5: reduced XOR=00000000; full XOR=656D6B2E
+  r=3, trial= 6: reduced XOR=00000000; full XOR=E6BC8063
+  r=3, trial= 7: reduced XOR=00000000; full XOR=19D3EF4E
+  r=3, trial= 8: reduced XOR=00000000; full XOR=88897441
+  r=3, trial= 9: reduced XOR=00000000; full XOR=1F1DE2AD
+  r=3, trial=10: reduced XOR=00000000; full XOR=5A39DB00
+     3 |              9 |               512 | 10/10 | 0/10
+
+Theoretical result: for fixed key and tweak, degree <= 2^r;
+XOR across a cube of dimension > 2^r is zero for all output bits.
+Full-round zero/nonzero counts are empirical, not a proof of security.
+Repeated same-tweak queries: relaxed laboratory model, not the original ACE query budget.
