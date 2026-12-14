@@ -1,0 +1,59 @@
+=== VIGENERE CIPHER EXPERIMENT ===
+Random seed: 18028750441724564345
+Plaintext length (A-Z only): 5253
+Generated key length: 5
+Actual key (for evaluation only): YMMEN
+Effective key: YMMEN
+Plaintext preview:  ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
+Ciphertext preview: MZMGYCMDQBPZURTGZQEEJKETEGZSEFKMXPTPAGTBDEFYQCZFWYCRFXUCOUXLYZPJBJXAARBFTIEMMPXBUMDHGFQOSHLFDCFGPQXU
+
+=== 1. KEY LENGTH ESTIMATION ===
+Length | Average IC
+     1 | 0.045409
+     2 | 0.045360
+     3 | 0.045429
+     4 | 0.045440
+     5 | 0.069062  <-- selected
+     6 | 0.045330
+     7 | 0.045437
+     8 | 0.045637
+     9 | 0.045312
+    10 | 0.069021
+    11 | 0.045303
+    12 | 0.045494
+    13 | 0.045366
+    14 | 0.045284
+    15 | 0.068732
+    16 | 0.045806
+    17 | 0.044958
+    18 | 0.045317
+    19 | 0.045217
+    20 | 0.069002
+Estimated key length: 5
+
+=== 2. FREQUENCY ANALYSIS (CHI-SQUARED) ===
+Position  1 | Y: 51.873, J: 3666.906, K: 4142.590
+Position  2 | M: 30.611, X: 3580.226, S: 4264.302
+Position  3 | M: 44.048, Y: 4368.447, X: 4373.885
+Position  4 | E: 29.056, P: 3174.547, D: 4094.111
+Position  5 | N: 37.465, Z: 4014.791, T: 4711.019
+Recovered key: YMMEN
+
+=== 3. KEY SPACE REDUCTION ===
+Initial search space for lengths 1-20: 20,725,274,851,017,785,518,433,805,270
+Full space for selected length: 26^5 = 11,881,376
+Retaining top 3 letters per position: 3^5 = 243
+Conditional reduction factor: 48,894.551x
+Conditional percentage reduction: 99.997954782%
+Conditional reduction in bits: 15.577
+Chi-squared evaluations: 130 (plus IC length estimation)
+Note: the reduced candidate set is represented, not exhaustively searched.
+
+=== 4. EVALUATION ===
+Effective key length correct: True
+Exact generated key recovered: True
+Equivalent key recovered: True
+True key in top-3 candidate set: True
+Plaintext character accuracy: 100.0000%
+Exact plaintext recovered: True
+Recovered plaintext preview: ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
