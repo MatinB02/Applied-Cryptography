@@ -1,0 +1,27 @@
+=== CHILOW-32 EXPERIMENT ===
+Official Table 6 test vector: PASS
+50 random round-trip and inverse tests: PASS
+Seed: 2026
+Key: F38B2FFC80A4DF5A51C9BC701E7EA419
+Base tweak: A5AEC7978306D03B
+Plaintext: Applied cryptography at Sharif University.
+Plaintext length (bytes): 42
+Padding bytes: 2
+
+Block | Tweak | Plaintext (hex) | Ciphertext (hex) | Recovered (hex)
+    0 | A5AEC7978306D03B | 4170706C | 6F27FECF | 4170706C
+    1 | A5AEC7978306D03C | 69656420 | AAAD1A14 | 69656420
+    2 | A5AEC7978306D03D | 63727970 | 3DB05036 | 63727970
+    3 | A5AEC7978306D03E | 746F6772 | 4E668710 | 746F6772
+    4 | A5AEC7978306D03F | 61706879 | C5604F88 | 61706879
+    5 | A5AEC7978306D040 | 20617420 | 88BF850B | 20617420
+    6 | A5AEC7978306D041 | 53686172 | 5D90A1D2 | 53686172
+    7 | A5AEC7978306D042 | 69662055 | E9174B9B | 69662055
+    8 | A5AEC7978306D043 | 6E697665 | E0815A40 | 6E697665
+    9 | A5AEC7978306D044 | 72736974 | 3B6B442B | 72736974
+   10 | A5AEC7978306D045 | 792E0202 | 44713B42 | 792E0202
+
+Ciphertext (hex): 6F27FECFAAAD1A143DB050364E668710C5604F8888BF850B5D90A1D2E9174B9BE0815A403B6B442B44713B42
+Recovered plaintext: Applied cryptography at Sharif University.
+Exact recovery: True
+Note: educational per-block tweak use, no authentication; not a production mode.
