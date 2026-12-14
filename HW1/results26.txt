@@ -1,0 +1,116 @@
+=== VIGENERE: UNIQUE 26-LETTER KEY ===
+Random seed: 4027361562546631309
+Plaintext length: 5253
+Actual key (evaluation only): IUSMHXGLADZYPRCKNFWBJOQVET
+Distinct letters: 26
+Plaintext preview:  ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
+Ciphertext preview: WHSOSBGCMRQLXEISAJWSUMIKVBVASETXRWGUNSEFHCGZZFWHIGIYBNZQJFZJAQCDDCNYJJZUQSHJEWBIOMYAZSEFNSCKTIFNZFCV
+
+=== 1. KEY LENGTH ESTIMATION ===
+Length | Average IC
+     1 | 0.038406
+     2 | 0.039163
+     3 | 0.038374
+     4 | 0.039249
+     5 | 0.038441
+     6 | 0.039065
+     7 | 0.038573
+     8 | 0.039091
+     9 | 0.038503
+    10 | 0.039323
+    11 | 0.038212
+    12 | 0.039190
+    13 | 0.052646
+    14 | 0.039439
+    15 | 0.038659
+    16 | 0.039065
+    17 | 0.038253
+    18 | 0.039224
+    19 | 0.038220
+    20 | 0.039142
+    21 | 0.038551
+    22 | 0.038953
+    23 | 0.038405
+    24 | 0.038864
+    25 | 0.037881
+    26 | 0.068878  <-- selected
+    27 | 0.038438
+    28 | 0.039366
+    29 | 0.038642
+    30 | 0.039502
+    31 | 0.038715
+    32 | 0.038638
+    33 | 0.037879
+    34 | 0.038932
+    35 | 0.038325
+    36 | 0.039506
+    37 | 0.038137
+    38 | 0.038959
+    39 | 0.052791
+    40 | 0.039097
+    41 | 0.037858
+    42 | 0.039620
+    43 | 0.038772
+    44 | 0.039424
+    45 | 0.038616
+    46 | 0.038569
+    47 | 0.038436
+    48 | 0.038702
+    49 | 0.038159
+    50 | 0.038557
+    51 | 0.037943
+    52 | 0.068978
+Estimated key length: 26
+
+=== 2. FREQUENCY ANALYSIS ===
+Position  1 | I: 28.046, T: 485.975, U: 659.838
+Position  2 | U: 19.867, H: 659.830, F: 714.477
+Position  3 | S: 24.229, Y: 653.233, F: 754.801
+Position  4 | M: 39.134, X: 467.752, L: 663.663
+Position  5 | H: 30.676, S: 611.780, T: 765.046
+Position  6 | X: 39.037, J: 598.379, D: 699.498
+Position  7 | G: 28.013, C: 721.259, T: 794.436
+Position  8 | L: 29.087, W: 564.588, A: 991.809
+Position  9 | A: 24.843, X: 722.755, L: 785.252
+Position 10 | D: 31.727, P: 515.766, C: 630.320
+Position 11 | Z: 34.828, K: 507.915, L: 898.458
+Position 12 | Y: 28.649, K: 737.651, R: 756.139
+Position 13 | P: 25.860, B: 541.931, R: 827.595
+Position 14 | R: 29.640, C: 670.064, H: 738.749
+Position 15 | C: 15.872, N: 728.699, B: 846.453
+Position 16 | K: 28.996, V: 497.966, J: 591.850
+Position 17 | N: 34.653, G: 766.223, Z: 841.607
+Position 18 | F: 25.257, Q: 685.913, R: 787.729
+Position 19 | W: 30.684, H: 651.940, I: 668.805
+Position 20 | B: 18.026, M: 635.404, N: 676.904
+Position 21 | J: 17.170, V: 820.712, P: 911.994
+Position 22 | O: 12.014, E: 942.891, L: 987.122
+Position 23 | Q: 39.931, B: 634.028, P: 1005.204
+Position 24 | V: 24.590, G: 542.466, L: 762.402
+Position 25 | E: 30.792, Q: 713.056, K: 819.963
+Position 26 | T: 27.273, E: 727.299, Z: 1000.846
+Independent best key: IUSMHXGLADZYPRCKNFWBJOQVET
+Independent key has distinct letters: True
+
+=== 3. KEY SPACE REDUCTION ===
+Unrestricted 26-letter key space: 26^26 = 6,156,119,580,207,157,310,796,674,288,400,203,776
+Unique-letter key space: 26! = 403,291,461,126,605,635,584,000,000
+Bits in unique-letter key space: 88.381953
+Top-3 space before enforcing distinct letters: 3^26 = 2,541,865,828,329
+Exact count of distinct-letter top-3 keys: 2,608
+Memoized search states: 9,751
+Best distinct-letter key: IUSMHXGLADZYPRCKNFWBJOQVET
+Best total chi-squared score: 718.894807
+Conditional reduction factor (26! / count): 1.546363e+23x
+Conditional reduction in bits: 77.033225
+Chi-squared evaluations: 676 (plus IC and constrained search)
+
+=== 4. EVALUATION ===
+Correct length: True
+Independent exact key recovered: True
+True key in top-3 candidate set: True
+Final recovered key: IUSMHXGLADZYPRCKNFWBJOQVET
+Exact key recovered: True
+Plaintext character accuracy: 100.0000%
+Exact plaintext recovered: True
+Recovered plaintext preview: ONACLEARMORNINGINEARLYSPRINGASMALLGROUPOFSTUDENTSLEFTTHECITYANDFOLLOWEDTHEROADTOWARDTHECOUNTRYSIDETH
